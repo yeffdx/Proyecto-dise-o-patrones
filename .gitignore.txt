@@ -1,0 +1,11 @@
+# Archivos y carpetas de PHP y entorno
+/vendor/
+/composer.lock
+
+# Archivos de caché del IDE
+.vscode/
+.idea/
+
+# Archivos de sesión y log (si existen)
+*.log
+*.session
